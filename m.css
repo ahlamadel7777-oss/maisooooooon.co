@@ -1,0 +1,113 @@
+/* === Base Styles === */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;  
+    font-family: system-ui; 
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+header{
+    width: 100%;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 25px;
+    position: relative; /* بدل absolute عشان الموبايل */
+}
+.logo{
+    font-size: 50px;
+}
+header ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+}
+header ul li{
+    margin-right: 30px;
+}
+header ul li a{
+    padding: 6px 15px;
+}
+header ul li a:hover{
+    background: white;
+    color: black;
+    border-radius: 20px;
+}
+.main{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+}
+.main img{
+    position: relative; /* بدل absolute */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.box {
+    width: 100%;
+    font-size: 14px;
+}
+
+/* === Responsive for Mobile === */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .logo {
+        font-size: 35px;
+        margin-bottom: 10px;
+    }
+
+    header ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    header ul li {
+        margin-right: 0;
+    }
+
+    header ul li a {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+
+    .main {
+        height: auto;
+    }
+
+    .main img {
+        height: auto;
+    }
+}
+
+/* === Optional Tablet View === */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .logo {
+        font-size: 45px;
+    }
+
+    header ul li a {
+        padding: 6px 12px;
+    }
+
+    .main {
+        height: 80vh;
+    }
+}
+
